@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Información SST</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      color: #333;
+    }
+    header {
+      background: #004c97;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #0066cc;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #004c97;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004c97;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #004c97;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    /* Responsivo */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        text-align: center;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Centro de Información de Seguridad y Salud en el Trabajo</h1>
+    <p>Sistema de Gestión Autónoma</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#areas">Áreas</a>
+    <a href="#documentos">Documentos</a>
+    <a href="#capacitaciones">Capacitaciones</a>
+    <a href="#reportes">Reportes</a>
+    <a href="#ayuda">Ayuda</a>
+  </nav>
+
+  <div class="container">
+    <section id="inicio">
+      <h2>Inicio</h2>
+      <p>Bienvenido al Centro de Información SST. Aquí encontrarás todo lo necesario para gestionar la seguridad y salud en el trabajo en nuestra empresa.</p>
+    </section>
+
+    <section id="areas">
+      <h2>Áreas</h2>
+      <ul>
+        <li>Producción</li>
+        <li>Calidad</li>
+        <li>Mantenimiento</li>
+        <li>Logística</li>
+        <li>Recursos Humanos</li>
+      </ul>
+    </section>
+
+    <section id="documentos">
+      <h2>Documentos</h2>
+      <p>Accede a políticas, manuales, procedimientos y formatos.</p>
+      <button>Ver Documentos</button>
+    </section>
+
+    <section id="capacitaciones">
+      <h2>Capacitaciones</h2>
+      <p>Encuentra cursos, materiales de apoyo y el calendario de próximas capacitaciones.</p>
+      <button>Explorar Capacitaciones</button>
+    </section>
+
+    <section id="reportes">
+      <h2>Reportes</h2>
+      <p>Registra incidentes, actos inseguros y haz seguimiento de planes de acción.</p>
+      <button>Reportar un Incidente</button>
+    </section>
+
+    <section id="ayuda">
+      <h2>Ayuda</h2>
+      <p>¿Tienes dudas? Encuentra preguntas frecuentes o contacta al área de SST.</p>
+      <button>Contactar SST</button>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Empresa XYZ - Centro de Información SST</p>
+  </footer>
+
+</body>
+</html>
